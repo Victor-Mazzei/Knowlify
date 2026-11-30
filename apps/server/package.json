@@ -21,7 +21,7 @@
     "@fastify/static": "^10.1.12",
     "@modelcontextprotocol/node": "^2.1.2",
     "@modelcontextprotocol/server": "^2.4.0",
-    "@napi-rs/canvas": "^1.2.0",
+    "@napi-rs/canvas": "^1.2.1",
     "adm-zip": "^0.6.1",
     "better-sqlite3": "^13.2.0",
     "fast-xml-parser": "^5.12.1",
@@ -34,10 +34,10 @@
     "@modelcontextprotocol/client": "^2.4.0",
     "@types/adm-zip": "^0.6.0",
     "@types/better-sqlite3": "^9.6.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "tsx": "^4.19.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "optionalDependencies": {
     "@huggingface/transformers": "^4.3.2"
